@@ -6,8 +6,6 @@ and use buttons for control at the shelf and a WiFi module for when I am not hom
 
 [[Button Control|https://github.com/Dylan101103/LED-Bookshelf/wiki/Button-Control]]
 
-Time Based Effects
-https://github.com/Dylan101103/LED-Bookshelf/wiki/Time-Based-Effects
+[[Time Based Effects|https://github.com/Dylan101103/LED-Bookshelf/wiki/Time-Based-Effects]]
 
-Wifi-Control
-https://github.com/Dylan101103/LED-Bookshelf/wiki/WiFi-Control
+[[Wifi-Control|https://github.com/Dylan101103/LED-Bookshelf/wiki/WiFi-Control]]
